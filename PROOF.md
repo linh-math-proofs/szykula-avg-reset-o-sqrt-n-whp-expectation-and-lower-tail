@@ -3,7 +3,7 @@
 - **Author:** Linh V. H. Le (`Unaffiliated, USA`, ORCID `0009-0009-4743-5806`)
 - **Repository:** <https://github.com/linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail>
 - **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25415274>
-- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-22-000208](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000208&version=1)
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-22-000208](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000208&version=2)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
